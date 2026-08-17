@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#1B1D1B"/>
+  <path d="M0 0 L1200 0 L1200 16 L0 16 Z" fill="#E8572A"/>
+
+  <path d="M80 470 L330 120 L420 300 L510 120 L760 470 Z" fill="#E8572A"/>
+  <line x1="80" y1="470" x2="760" y2="470" stroke="#F2EEE6" stroke-width="4"/>
+
+  <text x="830" y="300" font-family="'Arial Narrow', 'Helvetica Neue', sans-serif" font-size="120" font-weight="800" fill="#F2EEE6">FJELLVERK</text>
+  <text x="834" y="370" font-family="'Courier New', monospace" font-size="22" fill="#E8572A" letter-spacing="8">ALPINE EQUIPMENT — OSLO</text>
+
+  <text x="80" y="560" font-family="'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#B8BCB4">Packs, tents, and shells — designed, sewn, and tested in the mountains.</text>
+  <text x="80" y="600" font-family="'Courier New', monospace" font-size="14" fill="#5F635C" letter-spacing="3">EST. 1987 · TEN-YEAR REPAIR PROMISE · MARKVEIEN 41</text>
+</svg>
