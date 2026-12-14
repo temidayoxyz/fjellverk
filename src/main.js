@@ -93,7 +93,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Fjellverk AS · Oslo</span>
+      <span class="footer-copy">© 2026 Fjellverk AS, Oslo</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/fjellverk" target="_blank" rel="noopener noreferrer" aria-label="Fjellverk on GitHub">
         ${GH_ICON} temidayoxyz/fjellverk
       </a>
