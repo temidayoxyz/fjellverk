@@ -6,9 +6,9 @@
   --surface: #FAF7F1;
   --ink: #1F211E;
   --ink-soft: #4E524C;
-  --ink-mute: #8B8F85;
-  --orange: #E8572A;
-  --orange-hover: #D2481E;
+  --ink-mute: #696C65;
+  --orange: #B94522;
+  --orange-hover: #BD411B;
   --rule: #D8D3C7;
   --rule-dark: #333630;
   --display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
@@ -603,7 +603,7 @@ ul { list-style: none; }
   display: block;
   font-size: 0.75rem;
   letter-spacing: 0.06em;
-  color: var(--ink-mute);
+  color: #A8ACA4;
   margin-top: 0.15rem;
 }
 
@@ -697,7 +697,7 @@ ul { list-style: none; }
   border-color: var(--orange);
 }
 
-.newsletter-form input::placeholder { color: var(--ink-mute); }
+.newsletter-form input::placeholder { color: #A8ACA4; }
 
 .newsletter-form .btn { padding: 0.9rem 1.7rem; }
 
@@ -706,6 +706,8 @@ ul { list-style: none; }
   .newsletter-form input { border-right: 1px solid var(--rule-dark); }
   .newsletter-form .btn { justify-content: center; }
 }
+
+.section-dark .form-note { color: #A8ACA4; }
 
 .form-note {
   margin-top: 1rem;
@@ -766,7 +768,7 @@ ul { list-style: none; }
   transition: color 0.2s;
 }
 
-.footer-col a:hover { color: var(--orange); }
+.footer-col a:hover { color: #E8572A; }
 
 .footer-address {
   font-style: normal;
@@ -775,7 +777,7 @@ ul { list-style: none; }
   line-height: 1.7;
 }
 
-.footer-address a { display: inline-block; margin-top: 0.3rem; color: var(--orange); }
+.footer-address a { display: inline-block; margin-top: 0.3rem; color: #E8572A; }
 
 .footer-bottom {
   max-width: var(--max);
@@ -791,8 +793,12 @@ ul { list-style: none; }
 
 .footer-copy {
   font-size: 0.75rem;
-  color: #5F635C;
+  color: #7C807A;
 }
+
+.site-footer .footer-desc,
+.site-footer .footer-col h4,
+.site-footer .gh-link { color: #A8ACA4; }
 
 .gh-link {
   display: inline-flex;
@@ -803,7 +809,7 @@ ul { list-style: none; }
   transition: color 0.2s;
 }
 
-.gh-link:hover { color: var(--orange); }
+.gh-link:hover { color: #E8572A; }
 .gh-link svg { width: 15px; height: 15px; fill: currentColor; }
 
 /* ── Reveal ── */
@@ -1017,3 +1023,6 @@ ul { list-style: none; }
 .contact-form textarea { min-height: 130px; resize: vertical; }
 
 .form-note { font-size: 0.78rem; color: var(--ink-mute); }
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder { color: var(--ink-mute); }
