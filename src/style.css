@@ -1026,3 +1026,78 @@ ul { list-style: none; }
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder { color: var(--ink-mute); }
+
+/* ── Homepage hero redesign (body.home only; interior pages unchanged) ──
+   Flat ink top with full-width headline, photo band bottom 45%,
+   test-area strip restyled as a spec table overlaid at right on the band. */
+
+body.home .hero {
+  background: var(--coal);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-height: 0;
+  padding-top: 66px;
+}
+
+body.home .hero-content { order: 1; }
+
+body.home .hero::after { display: none; }
+
+body.home .hero-content {
+  padding-top: clamp(2.25rem, 5vw, 4rem);
+  padding-bottom: clamp(1.75rem, 3vw, 2.75rem);
+}
+
+body.home .hero h1 {
+  max-width: none;
+  font-size: clamp(3.1rem, 8vw, 6.9rem);
+  text-wrap: balance;
+}
+
+body.home .hero-lede { max-width: 58ch; }
+
+body.home .hero-media {
+  order: 2;
+  position: relative;
+  inset: auto;
+  z-index: auto;
+  height: 45vh;
+  min-height: 320px;
+  max-height: 540px;
+}
+
+body.home .hero-strip {
+  z-index: 3;
+  top: auto;
+  left: auto;
+  right: var(--pad);
+  bottom: clamp(1.25rem, 3vw, 2.5rem);
+  width: min(350px, calc(100% - (2 * var(--pad))));
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: normal;
+  overflow: visible;
+  background: var(--surface);
+  color: var(--ink);
+  padding: 0.4rem 0;
+}
+
+body.home .hero-strip span {
+  padding: 0.65rem 1.25rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+body.home .hero-strip span:last-child { border-bottom: none; }
+
+/* Duplicate filler span used to fill the old full-width strip. */
+body.home .hero-strip span:nth-child(5) { display: none; }
+
+@media (max-width: 640px) {
+  body.home .hero-media {
+    height: 44vh;
+    min-height: 300px;
+  }
+
+  body.home .hero-strip span { padding: 0.55rem 1rem; }
+}
